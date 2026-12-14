@@ -1,7 +1,7 @@
 # Projet individuel — Futur antérieur
 
-- **Nom** :
-- **Groupe** :
+- **Nom** : NISIC Sena 
+- **Groupe** : B2
 - **URL du site** :
 - **URL du dépôt** :
 - **URL Figma** :
